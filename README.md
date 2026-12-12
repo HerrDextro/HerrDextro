@@ -1,4 +1,4 @@
-# Hi there! I'm Neo Dijkstra (yes, my parents named me after Neo from the Matrix)
+# Hi there! I'm Neo Dijkstra
 
 ---
 
