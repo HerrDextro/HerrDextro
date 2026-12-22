@@ -68,7 +68,9 @@ Applications Development student at **Alte Kantonsschule Aarau (AKSA)** and **Be
 >
 > *"LITYMI: Larp It Till You Make It"* (together with Reazn)
 >
-> > *"I'm in a very Claude time of my life right now"* 
+> *"I'm in a very Claude time of my life right now"*
+> 
+> *"xQc vibe coded this in his room with a slop of prompts!"*
 
 <details>
 <summary><b>Open the quote archive</b></summary>
