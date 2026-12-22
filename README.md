@@ -62,11 +62,13 @@ Applications Development student at **Alte Kantonsschule Aarau (AKSA)** and **Be
 
 <img src="assets/head-quotes.svg" width="100%" alt="Quotes">
 
-> *"What in the Regular Expression is this code?!"* (me, IT student)
+> *"What in the Regular Expression is this code?!"* 
 >
 > *"This site is as responsive as a patient on the ICU."* (keinstein0)
 >
 > *"LITYMI: Larp It Till You Make It"* (together with Reazn)
+>
+> > *"I'm in a very Claude time of my life right now"* 
 
 <details>
 <summary><b>Open the quote archive</b></summary>
