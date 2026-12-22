@@ -64,7 +64,9 @@ Applications Development student at **Alte Kantonsschule Aarau (AKSA)** and **Be
 
 > *"What in the Regular Expression is this code?!"* (me, IT student)
 >
-> *"This site is as responsive as a patient on the ICU."* (also me)
+> *"This site is as responsive as a patient on the ICU."* (keinstein0)
+>
+> *"LITYMI: Larp It Till You Make It"* (together with Reazn)
 
 <details>
 <summary><b>Open the quote archive</b></summary>
