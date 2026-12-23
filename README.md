@@ -17,6 +17,12 @@ Applications Development student at **Alte Kantonsschule Aarau (AKSA)** and **Be
 
 > **Looking for a Praktikum from August 2027.** [Get in touch](mailto:neo@dijkstras.net).
 
+<img src="assets/skills.svg" width="100%" alt="Applications Development Student, Aargau, Switzerland. Interests: Software Development, Artificial Intelligence, System Design, Automation, RC planes/drones, Amateur Radio (RX / CB / ISM). Learning: C#, Python, Software Architecture, Embedded Systems, RF Physics, Electronics. Tools: Visual Studio / VS Code, Git, .NET, Ollama, Claude AI, Postman, Docker, KiCad, Fusion 360.">
+
+<details>
+<summary><b>View source</b></summary>
+<br>
+
 ```json
 {
   "role": "Applications Development Student",
@@ -51,6 +57,8 @@ Applications Development student at **Alte Kantonsschule Aarau (AKSA)** and **Be
 }
 ```
 
+</details>
+
 **Outside of code:** I [collect](https://herrdextro.github.io/collection/) oil lamps, surplus Soviet night vision and army generators.
 
 <img src="assets/head-projects.svg" width="100%" alt="Projects">
@@ -62,7 +70,7 @@ Applications Development student at **Alte Kantonsschule Aarau (AKSA)** and **Be
 <img src="assets/head-shoutouts.svg" width="100%" alt="Shoutouts">
 
 <p align="center">
-<a href="https://github.com/Keinstein0"><img src="assets/card-keinstein0.svg" width="50%" alt="keinstein0: Why ask AI if you have keinstein"></a><a href="https://github.com/reazndev"><img src="assets/card-reazn.svg" width="50%" alt="Reazn: Frontend Goat LITYMI"></a><br>
+<a href="https://github.com/Keinstein0"><img src="assets/card-keinstein.svg" width="50%" alt="keinstein0: Why ask AI if you have keinstein"></a><a href="https://github.com/reazndev"><img src="assets/card-reazn.svg" width="50%" alt="Reazn: Frontend Goat LITYMI"></a><br>
 <a href="https://github.com/Keinstein0"><img src="assets/btn-keinstein0-github.svg" width="25%" alt="keinstein0 on GitHub"></a><a href="https://www.keinstein0.ch/"><img src="assets/btn-keinstein0-site.svg" width="25%" alt="keinstein0.ch"></a><a href="https://github.com/reazndev"><img src="assets/btn-reazn-github.svg" width="25%" alt="Reazn on GitHub"></a><a href="https://ruu.by/"><img src="assets/btn-reazn-site.svg" width="25%" alt="ruu.by"></a><br>
 <a href="https://github.com/Keinstein0"><img src="assets/card-keinstein-cat.svg" width="100%" alt="Honorable mention: keinstein's cat"></a>
 </p>
