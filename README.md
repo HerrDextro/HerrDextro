@@ -56,8 +56,7 @@ Applications Development student at **Alte Kantonsschule Aarau (AKSA)** and **Be
 <img src="assets/head-projects.svg" width="100%" alt="Projects">
 
 <p align="center">
-<a href="https://github.com/HerrDextro/s23bucket"><img src="assets/card-s23bucket.svg" width="49%" alt="s23bucket: self-hosted file server"></a>
-<a href="https://github.com/HerrDextro/OpenAntenna-designer"><img src="assets/card-antennasim.svg" width="49%" alt="AntennaSim: desktop antenna designer"></a>
+<a href="https://github.com/HerrDextro/s23bucket"><img src="assets/card-s23bucket.svg" width="50%" alt="s23bucket: self-hosted file server"></a><a href="https://github.com/HerrDextro/OpenAntenna-designer"><img src="assets/card-antennasim.svg" width="50%" alt="AntennaSim: desktop antenna designer"></a>
 </p>
 
 <img src="assets/head-quotes.svg" width="100%" alt="Quotes">
