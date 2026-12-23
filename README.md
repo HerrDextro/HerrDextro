@@ -72,7 +72,8 @@ Applications Development student at **Alte Kantonsschule Aarau (AKSA)** and **Be
 <p align="center">
 <a href="https://github.com/Keinstein0"><img src="assets/card-keinstein.svg" width="50%" alt="keinstein0: Why ask AI if you have keinstein"></a><a href="https://github.com/reazndev"><img src="assets/card-reazn.svg" width="50%" alt="Reazn: Frontend Goat LITYMI"></a><br>
 <a href="https://github.com/Keinstein0"><img src="assets/btn-keinstein0-github.svg" width="25%" alt="keinstein0 on GitHub"></a><a href="https://www.keinstein0.ch/"><img src="assets/btn-keinstein0-site.svg" width="25%" alt="keinstein0.ch"></a><a href="https://github.com/reazndev"><img src="assets/btn-reazn-github.svg" width="25%" alt="Reazn on GitHub"></a><a href="https://ruu.by/"><img src="assets/btn-reazn-site.svg" width="25%" alt="ruu.by"></a><br>
-<a href="https://github.com/Keinstein0"><img src="assets/card-keinstein-cat.svg" width="100%" alt="Honorable mention: keinstein's cat"></a>
+<a href="https://github.com/TheVCrafter"><img src="assets/card-thevcrafter.svg" width="50%" alt="TheVCrafter: Powered by coffee"></a><a href="https://github.com/Keinstein0"><img src="assets/card-cat.svg" width="50%" alt="Honorable mention: keinstein's cat"></a><br>
+<a href="https://github.com/TheVCrafter"><img src="assets/btn-thevcrafter-github.svg" width="25%" alt="TheVCrafter on GitHub"></a><a href="https://thevcrafter.github.io/"><img src="assets/btn-thevcrafter-site.svg" width="25%" alt="TheVCrafter's portfolio"></a><a href="https://github.com/Keinstein0"><img src="assets/btn-cat.svg" width="50%" alt="The original cat, on keinstein0's GitHub"></a>
 </p>
 
 <img src="assets/head-quotes.svg" width="100%" alt="Quotes">
